@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/IonicaBizau/git-package-json.git"
+    "url": "https://github.com/IonicaBizau/git-package-json.git"
   },
   "keywords": [
     "git",
